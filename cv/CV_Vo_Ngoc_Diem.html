@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>CV - Võ Ngọc Diễm</title>
+<!-- Nguồn của assets/files/CV_Vo_Ngoc_Diem.pdf. Xuất PDF: node cv/build-pdf.js -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 0; }
+  :root {
+    --green: #2b5c3a;
+    --green-2: #3f7a50;
+    --gold: #c8902c;
+    --side: #e7f0e6;
+    --ink: #1f2a22;
+    --muted: #5b6b60;
+    --line: #cfe0cf;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 210mm; height: 297mm; }
+  body {
+    font-family: "Be Vietnam Pro", sans-serif;
+    color: var(--ink);
+    font-size: 9pt;
+    line-height: 1.4;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .page { display: grid; grid-template-columns: 65mm 1fr; width: 210mm; height: 297mm; overflow: hidden; }
+
+  /* ---------- Cột trái ---------- */
+  aside { background: var(--side); padding: 9mm 7mm 7mm 7mm; display: flex; flex-direction: column; }
+  .avatar { width: 34mm; height: 34mm; border-radius: 50%; border: 1.3mm solid #fff; outline: .7mm solid var(--gold);
+            margin: 0 auto 5mm; overflow: hidden; }
+  .avatar img { width: 100%; height: 100%; object-fit: cover; }
+  aside h3 { font-size: 10pt; font-weight: 800; color: var(--green); margin: 0 0 2mm; }
+  aside section { margin-bottom: 3.5mm; }
+  aside p { font-size: 8.4pt; }
+  .contact { list-style: none; font-size: 8pt; }
+  .contact li { position: relative; padding-left: 4.5mm; margin-bottom: .8mm; white-space: nowrap; }
+  .contact li::before { content: ""; position: absolute; left: 0; top: 1.6mm; width: 2mm; height: 2mm; border-radius: 50%; background: var(--green-2); }
+  .pills { display: flex; flex-wrap: wrap; gap: 1.1mm; }
+  .pills span { background: #fff; border: .25mm solid var(--line); border-radius: 3mm; padding: .2mm 2mm; font-size: 7.6pt; }
+  .awards { list-style: none; }
+  .awards li { display: grid; grid-template-columns: 6.5mm 1fr; gap: 2.2mm; align-items: center; margin-bottom: 1.4mm;
+               font-weight: 700; font-size: 8.8pt; line-height: 1.25; }
+  .awards b { width: 6.5mm; height: 6.5mm; border-radius: 50%; display: grid; place-items: center; color: #fff;
+              font-size: 8pt; background: var(--green); }
+  .awards b.gold { background: var(--gold); }
+  .photo { margin-top: auto; }
+  .photo img { width: 100%; max-height: 27mm; object-fit: cover; border-radius: 2mm; display: block; }
+  .photo small { font-size: 7pt; color: var(--muted); }
+
+  /* ---------- Cột phải ---------- */
+  main { padding: 9mm 10mm 7mm 9mm; }
+  h1 { font-size: 26pt; font-weight: 800; color: var(--green); letter-spacing: .3mm; line-height: 1.1; }
+  .role { color: var(--gold); font-weight: 600; font-size: 10.5pt; margin-top: 1.5mm; }
+  .school { color: var(--muted); font-size: 8.8pt; }
+  h2 { display: flex; align-items: center; gap: 3mm; font-size: 12pt; font-weight: 800; color: var(--green);
+       margin: 4.2mm 0 2mm; }
+  h2::after { content: ""; flex: 1; height: .3mm; background: var(--line); }
+  .item { margin-bottom: 2mm; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 3mm; }
+  .row strong { font-size: 9.6pt; font-weight: 700; }
+  .meta { color: var(--muted); font-size: 7.8pt; white-space: nowrap; }
+  .sub { color: var(--green-2); font-weight: 600; font-size: 8pt; }
+  .badge { display: inline-block; background: var(--gold); color: #fff; border-radius: 3mm; padding: 0 2.2mm;
+           font-size: 7pt; font-weight: 800; letter-spacing: .2mm; margin-left: 1.5mm; vertical-align: 1px; }
+  .badge.green { background: var(--green-2); }
+  ul.dots { list-style: none; margin-top: .8mm; }
+  ul.dots li { position: relative; padding-left: 4.5mm; margin-bottom: .4mm; }
+  ul.dots li::before { content: ""; position: absolute; left: 1mm; top: 1.9mm; width: 1.3mm; height: 1.3mm; border-radius: 50%; background: var(--green-2); }
+  a { color: inherit; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="page">
+  <aside>
+    <div class="avatar"><img src="img/avatar.jpg" alt="Võ Ngọc Diễm"></div>
+
+    <section>
+      <h3>Liên hệ</h3>
+      <ul class="contact">
+        <li>0865 374 397</li>
+        <li>vongocdiem43974497<br>@gmail.com</li>
+        <li>facebook.com/diem.vongoc.562</li>
+        <li>minvoweb.github.io/<br>vo-ngoc-diem-portfolio</li>
+        <li>TP. Hồ Chí Minh</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Mục tiêu nghề nghiệp</h3>
+      <p>Thực tập tại ngân hàng, công ty chứng khoán, bộ phận tài chính doanh nghiệp hoặc mảng e-commerce; hướng tới vị trí chuyên viên phân tích tài chính và e-commerce.</p>
+    </section>
+
+    <section>
+      <h3>Kỹ năng</h3>
+      <div class="pills">
+        <span>Phân tích tài chính, P&amp;L</span>
+        <span>Nghiên cứu định lượng</span>
+        <span>Tin học văn phòng</span>
+        <span>Thuyết trình</span>
+        <span>Làm việc nhóm</span>
+        <span>Lãnh đạo nhóm</span>
+      </div>
+    </section>
+
+    <section>
+      <h3>Công cụ</h3>
+      <div class="pills">
+        <span>Claude AI</span>
+        <span>Lovable</span>
+        <span>HTML/CSS</span>
+        <span>GitHub Pages</span>
+        <span>Google Ads Script</span>
+      </div>
+    </section>
+
+    <section>
+      <h3>Ngoại ngữ</h3>
+      <p>Tiếng Anh: điểm đầu vào HUB 6.0; đang học IELTS, mục tiêu 6.5.</p>
+    </section>
+
+    <section>
+      <h3>Thành tích nổi bật</h3>
+      <ul class="awards">
+        <li><b class="gold">2</b>Á quân EEC HUB 2026</li>
+        <li><b>8</b>Top 8 AIC 2026</li>
+        <li><b>★</b>Đại sứ SEED Festival 2026</li>
+        <li><b class="gold">9</b>9 huy chương Vovinam</li>
+      </ul>
+    </section>
+
+    <div class="photo">
+      <img src="img/eec.jpg" alt="Á quân EEC HUB 2026">
+      <small>Á quân EEC HUB 2026</small>
+    </div>
+  </aside>
+
+  <main>
+    <h1>VÕ NGỌC DIỄM</h1>
+    <div class="role">Sinh viên Tài chính – Ngân hàng Quốc tế Song bằng</div>
+    <div class="school">Đại học Ngân hàng TP. Hồ Chí Minh (HUB)</div>
+
+    <h2>Học vấn</h2>
+    <div class="item">
+      <div class="row"><strong>Đại học Ngân hàng TP. Hồ Chí Minh (HUB)</strong><span class="meta">Sinh viên năm 1</span></div>
+      <div class="sub">Tài chính – Ngân hàng, chương trình Quốc tế Song bằng</div>
+      <ul class="dots"><li>Liên kết đào tạo với Đại học Toulon (Pháp), bằng cấp được Liên minh châu Âu công nhận.</li></ul>
+    </div>
+    <div class="item">
+      <div class="row"><strong>Trường THPT Trịnh Hoài Đức</strong><span class="meta">Tốt nghiệp</span></div>
+      <ul class="dots"><li>2 năm học sinh giỏi, 1 năm học sinh xuất sắc; điểm ĐGNL 836, V-SAT 356.</li></ul>
+    </div>
+
+    <h2>Kinh nghiệm</h2>
+    <div class="item">
+      <div class="row"><strong>Thực tập sinh – Công ty Phú Quý</strong><span class="meta">Nhập khẩu – phân phối gia dụng</span></div>
+      <ul class="dots">
+        <li>Tính P&amp;L (doanh thu – chi phí – lợi nhuận) theo từng sản phẩm.</li>
+        <li>Xây dashboard 9 màn hình phân tích đối thủ ngành gia dụng bếp.</li>
+        <li>Làm catalog khuyến mãi Super Chef 15 trang: chụp hình, đăng bài, tạo content.</li>
+        <li>Dùng Google Ads Script phân loại sản phẩm tự động.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="row"><strong>Website MRI AUTO (tự do)</strong><span class="meta">minvoweb.github.io/mriauto</span></div>
+      <ul class="dots"><li>Thiết kế website gara ô tô TP.HCM ưu tiên điện thoại: bảng giá theo số chỗ xe, nút Gọi/Zalo đặt lịch.</li></ul>
+    </div>
+
+    <h2>Hoạt động học thuật</h2>
+    <div class="item">
+      <div class="row"><strong>E-commerce Export Challenge HUB 2026<span class="badge">Á QUÂN</span></strong><span class="meta">10–11/2026</span></div>
+      <div class="sub">Nhóm trưởng · Nhóm Vietrise</div>
+      <ul class="dots"><li>Dự án đưa nội thất gỗ Việt Nam lên Amazon Mỹ; phụ trách P&amp;L và kế hoạch vận hành.</li></ul>
+    </div>
+    <div class="item">
+      <div class="row"><strong>Cuộc thi học thuật AIC 2026<span class="badge green">TOP 8</span></strong><span class="meta">12/2026</span></div>
+      <div class="sub">Chủ đề “Chuyên gia AI &amp; Tự động hóa trong thời kỳ đổi mới sáng tạo”</div>
+      <ul class="dots"><li>SAFE BANK AI: website dùng AI giúp người dùng nhận diện lừa đảo ngân hàng (tin nhắn, cuộc gọi, số tài khoản, bill, QR).</li><li>Website sản phẩm: safe-bank-ai-six.vercel.app</li></ul>
+    </div>
+    <div class="item">
+      <div class="row"><strong>CLB Nghiên cứu Khoa học SPY</strong><span class="meta">Ban Chuyên môn</span></div>
+      <ul class="dots">
+        <li>Đề tài cá nhân: ý định sử dụng BNPL (mua trước trả sau) trong du lịch, mô hình UTAUT2, PLS-SEM.</li>
+        <li>Đề tài nhóm: quảng cáo xanh, influencer và ý định mua xanh của Gen Z TP.HCM.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="row"><strong>Đại sứ – SEED Business School Festival Vietnam 2026</strong><span class="meta">12/2026</span></div>
+    </div>
+    <div class="item">
+      <div class="row"><strong>Khóa học Blockchain and Digital Assets</strong><span class="meta">19–23/10/2026</span></div>
+      <ul class="dots"><li>HUB phối hợp German Sparkassenstiftung Asia; nhận Certificate of Attendance.</li></ul>
+    </div>
+
+    <h2>Hoạt động ngoại khóa</h2>
+    <ul class="dots">
+      <li>Hội nghị B2B “Match To Growth 2026” (Amazon đồng tổ chức), 21/11/2026.</li>
+      <li>Trại hè 100% tiếng Anh tại RMIT (1 tháng), nhận chứng nhận hoàn thành.</li>
+      <li>4 năm lớp trưởng; 2 năm ủy viên Ban chỉ huy Liên đội; MC chào cờ.</li>
+      <li>Vovinam: 9 huy chương đối kháng và quyền thuật.</li>
+    </ul>
+  </main>
+</div>
+</body>
+</html>
